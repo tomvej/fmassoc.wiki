@@ -11,4 +11,6 @@ There are a few plug-ins worth checking out:
 * [Data model](https://github.com/tomvej/fmassoc/tree/sample/org.tomvej.fmassoc.model) -- data model. Defines database model, path-related classes, interfaces for path finding algorithm and *path properties* (such as length, aggregate multiplicity, ...) which can be used in pruning.
 * [Path properties examples](https://github.com/tomvej/fmassoc/tree/sample/plugins/org.tomvej.fmassoc.plugin.properties.basic). [Path width](https://github.com/tomvej/fmassoc/blob/sample/plugins/org.tomvej.fmassoc.plugin.properties.basic/src/org/tomvej/fmassoc/plugin/properties/basic/PathWidth.java) might be especially interesting.
 * [Pruning-based path finder](https://github.com/tomvej/fmassoc/tree/sample/plugins/org.tomvej.fmassoc.plugin.prioritydfpathfinder) -- the key path finding algorithm.
-* 
+* [Utilities for SQL transformation](https://github.com/tomvej/fmassoc/tree/sample/org.tomvej.fmassoc.transform.sql).
+
+The architecture ([short outline](https://github.com/tomvej/fmassoc/blob/sample/architecture.txt)) could also be noted.
