@@ -5,3 +5,7 @@ This project was created to help my colleagues at work. We had the following set
 **Note: This is only a showcase of my code, not an actual working example. I removed code specific to our company product, most notably database model loading.** I might create an example data model sometime later.
 
 This application is written in Eclipse RCP 4 and contains a [target platform file](https://github.com/tomvej/fmassoc/blob/sample/fmassoc.target). It uses a variant of [IDDFS](http://en.wikipedia.org/wiki/Iterative_deepening_depth-first_search) with pruning.
+
+## Interesting Snippets
+There are a few plug-ins worth checking out:
+* [Data model](https://github.com/tomvej/fmassoc/tree/sample/org.tomvej.fmassoc.model) -- data model. Defines database model, path-related classes, interfaces for path finding algorithm and *path properties* (such as length, aggregate multiplicity, ...) which can be used in pruning.
