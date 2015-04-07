@@ -1,6 +1,6 @@
 # Association Query Generator
 
-This project was created to help my colleagues at work. We had the following setup: Our application had a quite large database model with more than 300 tables. Most of us were not sure what data was stored in each table, not to mention how to get records from one table associated with a record from some other table (via foreign keys or other methods). This tool loads database model into its memory and searches associations for paths between tables selected by the user. It can then convert the path into a JOIN-based SQL query which can be used to query the database for associated objects.
+This project was created to help my colleagues at work. We had the following setup: Our application had a quite large database model with more than 300 tables. Most of us were not sure what data was stored in each table, not to mention how to get records from one table associated with a record from some other table (via foreign keys or other methods). This tool loads database model into its memory and searches associations for paths between tables selected by the user (user can select multiple successive destination tables and forbidden tables). It can then convert the path into a JOIN-based SQL query which can be used to query the database for associated objects.
 
 **Note: This is only a showcase of my code, not an actual working example. I removed code specific to our company product, most notably database model loading.** I might create an example data model sometime later.
 
@@ -9,3 +9,4 @@ This application is written in Eclipse RCP 4 and contains a [target platform fil
 ## Interesting Snippets
 There are a few plug-ins worth checking out:
 * [Data model](https://github.com/tomvej/fmassoc/tree/sample/org.tomvej.fmassoc.model) -- data model. Defines database model, path-related classes, interfaces for path finding algorithm and *path properties* (such as length, aggregate multiplicity, ...) which can be used in pruning.
+* [Pruning-based path finder](https://github.com/tomvej/fmassoc/tree/sample/plugins/org.tomvej.fmassoc.plugin.prioritydfpathfinder) -- the key path finding algorithm.
