@@ -12,5 +12,6 @@ There are a few plug-ins worth checking out:
 * [Path properties examples](https://github.com/tomvej/fmassoc/tree/sample/plugins/org.tomvej.fmassoc.plugin.properties.basic). [Path width](https://github.com/tomvej/fmassoc/blob/sample/plugins/org.tomvej.fmassoc.plugin.properties.basic/src/org/tomvej/fmassoc/plugin/properties/basic/PathWidth.java) might be especially interesting.
 * [Pruning-based path finder](https://github.com/tomvej/fmassoc/tree/sample/plugins/org.tomvej.fmassoc.plugin.prioritydfpathfinder) -- the key path finding algorithm.
 * [Utilities for SQL transformation](https://github.com/tomvej/fmassoc/tree/sample/org.tomvej.fmassoc.transform.sql).
+* [SQL transformation example](https://github.com/tomvej/fmassoc/tree/sample/org.tomvej.fmassoc.parts.sql.independent).
 
 The architecture ([short outline](https://github.com/tomvej/fmassoc/blob/sample/architecture.txt)) could also be noted.
