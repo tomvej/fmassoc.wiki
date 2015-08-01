@@ -2,7 +2,7 @@
 
 This project was created to help my colleagues at work. We had the following setup: Our application had a quite large database model with more than 300 tables. Most of us were not sure what data was stored in each table, not to mention how to get records from one table associated with a record from some other table (via foreign keys or other methods). This tool loads database model into memory and searches associations for paths between tables selected by the user (user can also select forbidden tables or multiple successive destination tables). It can then convert the path into a JOIN-based SQL query which can be used to query the database for associated objects.
 
-You can try the application with an example data model which is part of the repository. However, I have not yet publish an installer, so the only way to do it is to download and build it.
+You can try the application with an [[example data model]] which is part of the repository. However, I have not yet publish an installer, so the only way to do it is to download and build it.
 
 **Note: I cannot publish the original data model, nor does the example data model has the same format as the original data model had.**
 
