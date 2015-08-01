@@ -1,0 +1,1 @@
+Example data model is built into the application and can be create via models manager (File > Models ... New). It has the following structure:
