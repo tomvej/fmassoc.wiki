@@ -10,10 +10,10 @@ This application is written in Eclipse RCP 4 and contains a [target platform fil
 
 ## Interesting Snippets
 There are a few plug-ins worth checking out:
-* [Data model](https://github.com/tomvej/fmassoc/tree/sample/org.tomvej.fmassoc.model) -- data model. Defines database model, path-related classes, interfaces for path finding algorithm and *path properties* (such as length, aggregate multiplicity, ...) which can be used in pruning.
-* [Path properties examples](https://github.com/tomvej/fmassoc/tree/sample/plugins/org.tomvej.fmassoc.plugin.properties.basic). [Path width](https://github.com/tomvej/fmassoc/blob/sample/plugins/org.tomvej.fmassoc.plugin.properties.basic/src/org/tomvej/fmassoc/plugin/properties/basic/PathWidth.java) might be especially interesting.
-* [Pruning-based path finder](https://github.com/tomvej/fmassoc/tree/sample/plugins/org.tomvej.fmassoc.plugin.prioritydfpathfinder) -- the key path finding algorithm.
-* [Utilities for SQL transformation](https://github.com/tomvej/fmassoc/tree/sample/org.tomvej.fmassoc.transform.sql).
-* [SQL transformation example](https://github.com/tomvej/fmassoc/tree/sample/org.tomvej.fmassoc.parts.sql.independent).
+* [Data model](https://github.com/tomvej/fmassoc/tree/public/org.tomvej.fmassoc.model) -- data model. Defines database model, path-related classes, interfaces for path finding algorithm and *path properties* (such as length, aggregate multiplicity, ...) which can be used in pruning.
+* [Path properties examples](https://github.com/tomvej/fmassoc/tree/public/plugins/org.tomvej.fmassoc.plugin.properties.basic). [Path width](https://github.com/tomvej/fmassoc/blob/public/plugins/org.tomvej.fmassoc.plugin.properties.basic/src/org/tomvej/fmassoc/plugin/properties/basic/PathWidth.java) might be especially interesting.
+* [Pruning-based path finder](https://github.com/tomvej/fmassoc/tree/public/plugins/org.tomvej.fmassoc.plugin.prioritydfpathfinder) -- the key path finding algorithm.
+* [Utilities for SQL transformation](https://github.com/tomvej/fmassoc/tree/public/org.tomvej.fmassoc.transform.sql).
+* [SQL transformation example](https://github.com/tomvej/fmassoc/tree/public/org.tomvej.fmassoc.parts.sql.independent).
 
-The architecture ([short outline](https://github.com/tomvej/fmassoc/blob/sample/architecture.txt)) could also be noted.
+The architecture ([short outline](https://github.com/tomvej/fmassoc/blob/public/architecture.txt)) could also be noted.
